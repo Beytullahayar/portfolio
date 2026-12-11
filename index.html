@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beytullah Ayar – Frontend Developer</title>
+  <meta name="description" content="Beytullah Ayar, frontend and web developer. Fast, luxury responsive websites, real-time web applications and custom digital solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://beytullahayar.github.io/portfolio/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="splash" id="splash"><div><b>beytullah.dev</b><span data-i18n="splash">Portfolio loading</span><i></i></div></div>
+
+  <header class="nav">
+    <a class="logo" href="#home">beytullah.dev</a>
+    <nav>
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#work" data-i18n="nav_work">Work</a>
+      <a href="#experience" data-i18n="nav_exp">Experience</a>
+      <a href="#resume" data-i18n="nav_cv">Resume</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-controls">
+      <button class="lang-btn" id="lang-toggle" aria-label="Switch language">TR</button>
+      <button class="theme" id="theme" aria-label="Switch light or dark theme">☀</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero view">
+      <div class="hero-text reveal">
+        <p class="label"><span class="dot"></span><span data-i18n="hero_label">Frontend & Web Engineering · Remote</span></p>
+        <h1>Frontend <span>Developer</span></h1>
+        <p class="sub"><span data-i18n="hero_sub">UI Engineer & Web Builder</span><i class="caret"></i></p>
+        <p class="lead" data-i18n="hero_lead">I'm Beytullah Ayar, a Web Design and Coding student at Bingöl University and frontend developer. I design, engineer, and deploy fast, luxury responsive websites, real-time web applications, and custom digital solutions for commercial businesses remotely.</p>
+        <div class="actions">
+          <a class="btn solid cv-download" href="Beytullah Ayar - Curriculum Vitae.pdf" download data-i18n="btn_cv">Download CV</a>
+          <a class="btn" href="#work" data-i18n="btn_projects">View projects</a>
+        </div>
+      </div>
+
+      <div class="badge-wrap reveal">
+        <span class="chip c1">JavaScript · Python · Node.js</span>
+        <span class="chip c2" data-i18n="badge_chip">Luxury web & real-time systems · Remote</span>
+        <div class="swing" id="swing">
+          <div class="lanyard"></div>
+          <div class="badge">
+            <div class="badge-top"></div>
+            <img class="avatar" id="avatar" src="photos/profile.jpg" alt="Beytullah Ayar" draggable="false">
+            <b>Beytullah Ayar</b>
+            <span>Frontend Developer</span>
+            <small>Bingöl University · 2026</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats reveal view" data-view="home">
+      <div><b>8</b><span data-i18n="stat_projects">Live & Production Projects</span></div>
+      <div><b>6</b><span data-i18n="stat_certs">Certifications</span></div>
+      <div><b>1</b><span data-i18n="stat_client">Commercial Client</span></div>
+    </section>
+
+    <section id="work" class="view">
+      <div class="head reveal">
+        <p class="label" data-i18n="work_label">Selected works</p>
+        <h2 data-i18n="work_title">Portfolio Showcase</h2>
+        <p data-i18n="work_desc">Explore my projects, certifications and technical skills.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist">
+        <button role="tab" class="on" data-tab="projects" data-i18n="tab_projects">Projects</button>
+        <button role="tab" data-tab="certs" data-i18n="tab_certs">Certificates</button>
+        <button role="tab" data-tab="stack" data-i18n="tab_stack">Tech Stack</button>
+      </div>
+
+      <div class="panel on" id="projects">
+        <article class="card">
+          <h3 data-i18n="p1_title">Yeşilçam Patisserie — Real-Time QR Table Ordering & POS System</h3>
+          <p class="what" data-i18n="p1_what">QR table ordering, live kitchen display, and waiter management system built for a 13-table patisserie in Den Haag, Netherlands.</p>
+          <p data-i18n="p1_desc">Built a real-time hospitality workflow running in live production. Customers scan table-specific QR codes (13 tables) to browse the menu, place orders, call a waiter, or request the bill. Orders push instantly to the Kitchen Display with audio alerts and status tracking (Preparing / Ready), while waiters manage table statuses, service delivery, and daily product sales reports.</p>
+          <ul class="tags"><li>JavaScript</li><li>Real-Time Sync</li><li>QR System</li><li>POS & Kitchen UI</li><li>Production System</li></ul>
+          <p class="foot" data-i18n="p1_foot">Live in Production · Den Haag, NL (Client System)</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p2_title">Yeşilçam Patisserie — Multilingual Web Platform, Reservation & Baklava Order System</h3>
+          <p class="what" data-i18n="p2_what">Trilingual (TR / NL / EN) luxury commercial web application featuring dynamic Euro pricing, table reservations, and WhatsApp/Outlook order automation.</p>
+          <p data-i18n="p2_desc">Designed and built a custom luxury web application for Yeşilçam Patisserie in Den Haag. Features instant TR/NL/EN language switching, live opening-hour status, an interactive Baklava & Dessert order calculator with automated Euro (€) pricing, a Breakfast & Table Reservation module, and one-click order/booking dispatch via WhatsApp and Outlook.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>i18n (TR/NL/EN)</li><li>WhatsApp Integration</li><li>Luxury UI</li></ul>
+          <p class="foot" data-i18n="p2_foot">Live in Production · Den Haag, NL (Client Project)</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p3_title">Yeşilçam Patisserie — Official Restaurant Website</h3>
+          <p class="what" data-i18n="p3_what">Fully responsive luxury business website with a dark glass-style design for a patisserie in Den Haag.</p>
+          <p data-i18n="p3_desc">Built remotely for a client and in active use today. Handled the layout, frontend development, and deployment of the main restaurant website presenting the menu and brand online.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Web</li><li>Glass UI</li></ul>
+          <div class="links"><a href="https://yesssilcam.github.io/yesilcampatisserie-menu/" target="_blank" rel="noopener" data-i18n="link_demo">Live demo</a></div>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p4_title">Design Token MCP (Live Theme Engine)</h3>
+          <p class="what" data-i18n="p4_what">AI-integrated live theme engine powered by Model Context Protocol.</p>
+          <p data-i18n="p4_desc">Built a modular Node.js Model Context Protocol (MCP) server connecting AI assistants (VS Code / Claude) directly to a live web preview to inspect, generate, and update design tokens (<code>tokens.json</code> & <code>tokens.css</code>) in real time.</p>
+          <ul class="tags"><li>Node.js</li><li>MCP SDK</li><li>JavaScript</li><li>Design Tokens</li></ul>
+          <div class="links"><a href="https://github.com/Beytullahayar/design-token-mcp" target="_blank" rel="noopener" data-i18n="link_source">Source code</a></div>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p5_title">Aura Islam — Islamic Companion & Prayer Times Web App</h3>
+          <p class="what" data-i18n="p5_what">Mobile-first Islamic lifestyle web app featuring live prayer countdowns, Hijri calendar integration, Qibla finder, and Dhikr counter.</p>
+          <p data-i18n="p5_desc">Designed and built a sleek, glassmorphic mobile-first web application displaying location-based daily prayer times, real-time countdown progress bars, dual Gregorian/Hijri dates, Qibla direction tools, and an interactive Dhikr counter.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>REST API</li><li>Mobile-First UI</li></ul>
+          <div class="links"><a href="https://auraislam.github.io" target="_blank" rel="noopener" data-i18n="link_demo">Live demo</a></div>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p6_title">STORE.IO — Editorial E-Commerce Storefront</h3>
+          <p class="what" data-i18n="p6_what">Minimalist luxury e-commerce catalog featuring category filtering, persistent shopping cart, and clean editorial UI.</p>
+          <p data-i18n="p6_desc">Developed a high-contrast e-commerce web storefront with dynamic category filtering (Electronics, Apparel, Software), interactive product catalog, cart state management, and responsive layout.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>E-Commerce UI</li><li>Responsive Web</li></ul>
+          <div class="links"><a href="https://beytullahayar.github.io/-STORE.IO/" target="_blank" rel="noopener" data-i18n="link_demo">Live demo</a><a href="https://github.com/Beytullahayar/-STORE.IO" target="_blank" rel="noopener" data-i18n="link_source">Source code</a></div>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p7_title">Weather App — React & Vite Edition</h3>
+          <p class="what" data-i18n="p7_what">Modern weather dashboard with live data, a bilingual interface and a 5-day forecast.</p>
+          <p data-i18n="p7_desc">Built with React and Vite. Displays live weather by city with feels-like temperature, humidity, wind and pressure metrics, a 5-day forecast and an EN/TR interface, deployed on GitHub Pages.</p>
+          <ul class="tags"><li>React</li><li>Vite</li><li>JavaScript</li><li>REST API</li><li>i18n</li></ul>
+          <div class="links"><a href="https://beytullahayar.github.io/weather-app-react/" target="_blank" rel="noopener" data-i18n="link_demo">Live demo</a><a href="https://github.com/Beytullahayar/weather-app-react" target="_blank" rel="noopener" data-i18n="link_source">Source code</a></div>
+        </article>
+        <article class="card">
+          <h3 data-i18n="p8_title">Currency Converter</h3>
+          <p class="what" data-i18n="p8_what">Convert currencies with live daily exchange rates.</p>
+          <p data-i18n="p8_desc">Fetches live exchange rates from a REST API and calculates conversions based on the entered amount and selected currencies, with input validation.</p>
+          <ul class="tags"><li>JavaScript</li><li>REST API</li><li>async/await</li></ul>
+          <div class="links"><a href="https://beytullahayar.github.io/currency-converter/" target="_blank" rel="noopener" data-i18n="link_demo">Live demo</a><a href="https://github.com/Beytullahayar/currency-converter" target="_blank" rel="noopener" data-i18n="link_code">Code</a></div>
+        </article>
+      </div>
+
+      <div class="panel" id="certs">
+        <div class="cert-grid">
+          <figure class="cert" data-full="meb-certificate.jpeg">
+            <img src="meb-certificate.jpeg" alt="Official Business Opening and Trade Certificate" loading="lazy">
+            <figcaption>
+              <b data-i18n="c1_title">Official Business Opening & Trade Certificate (IT & Software)</b>
+              <span data-i18n="c1_sub">T.C. Ministry of National Education · Jun 2025</span>
+            </figcaption>
+          </figure>
+          <figure class="cert" data-full="cisco.jpeg">
+            <img src="cisco.jpeg" alt="Cisco PCAP Programming Essentials in Python certificate" loading="lazy">
+            <figcaption>
+              <b>PCAP – Programming Essentials in Python</b>
+              <span>Cisco Networking Academy · May 2022</span>
+            </figcaption>
+          </figure>
+          <figure class="cert" data-full="cloude.jpeg">
+            <img src="cloude.jpeg" alt="Anthropic Claude course certificate" loading="lazy">
+            <figcaption>
+              <b data-i18n="c3_title">Anthropic Claude Course Completion</b>
+              <span data-i18n="c3_sub">BTK Academy · Oct 2026</span>
+            </figcaption>
+          </figure>
+          <figure class="cert" data-full="chat.jpeg">
+            <img src="chat.jpeg" alt="ChatGPT course certificate" loading="lazy">
+            <figcaption>
+              <b data-i18n="c4_title">ChatGPT Course Completion</b>
+              <span data-i18n="c4_sub">BTK Academy · Oct 2026</span>
+            </figcaption>
+          </figure>
+          <figure class="cert" data-full="gamma.jpeg">
+            <img src="gamma.jpeg" alt="Gamma AI course certificate" loading="lazy">
+            <figcaption>
+              <b data-i18n="c5_title">Gamma AI Course Completion</b>
+              <span data-i18n="c5_sub">BTK Academy · Oct 2026</span>
+            </figcaption>
+          </figure>
+          <figure class="cert" data-full="btk-ai-apps.jpeg">
+            <img src="btk-ai-apps.jpeg" alt="Artificial Intelligence Applications course certificate" loading="lazy">
+            <figcaption>
+              <b data-i18n="c6_title">Artificial Intelligence Applications Course Completion</b>
+              <span data-i18n="c6_sub">BTK Academy · Dec 2026</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="panel" id="stack">
+        <div class="tiles">
+          <div><img src="html.jpg" alt="HTML5" class="tech-icon"><span>HTML5</span></div>
+          <div><img src="css.png" alt="CSS3" class="tech-icon"><span>CSS3</span></div>
+          <div><img src="js.jpg" alt="JavaScript" class="tech-icon"><span>JavaScript</span></div>
+          <div><img src="rest.png" alt="API" class="tech-icon"><span>REST · Fetch</span></div>
+          <div><img src="github.png" alt="Git" class="tech-icon"><span>Git · GitHub</span></div>
+          <div><img src="pyhon.png" alt="Python" class="tech-icon"><span>Python</span></div>
+          <div><img src="react.svg" alt="React" class="tech-icon"><span>React</span></div>
+          <div><img src="vite.svg" alt="Vite" class="tech-icon"><span>Vite</span></div>
+          <div><img src="node.svg" alt="Node.js" class="tech-icon"><span>Node.js</span></div>
+          <div><img src="java.svg" alt="Java" class="tech-icon"><span>Java</span></div>
+          <div><img src="go.svg" alt="Go" class="tech-icon"><span>Go</span></div>
+          <div><img src="mcp.svg" alt="MCP" class="tech-icon"><span>MCP · AI Workflows</span></div>
+          <div><img src="win.png" alt="Windows" class="tech-icon"><span>Windows OS</span></div>
+          <div><img src="net.png" alt="Network" class="tech-icon"><span data-i18n="stack_net">Network cabling</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="view">
+      <div class="head reveal">
+        <p class="label" data-i18n="exp_label">Career path</p>
+        <h2 data-i18n="exp_title">Experience and Education</h2>
+      </div>
+      <ol class="tl">
+        <li class="reveal"><h3 data-i18n="e1_title">Freelance Web & Systems Developer</h3><p data-i18n="e1_desc">Sep 2026 – Present · Remote<br>Built and maintain a live real-time QR table ordering, kitchen display and POS system for a 13-table patisserie in Den Haag, along with a trilingual (TR / NL / EN) luxury reservation and order web platform.</p></li>
+        <li class="reveal"><h3 data-i18n="e2_title">Bingöl University</h3><p data-i18n="e2_desc">Sep 2026 – Jun 2028<br>Associate degree, Web Design and Coding.</p></li>
+        <li class="reveal"><h3 data-i18n="e3_title">Official Business Opening & Trade Certificate</h3><p data-i18n="e3_desc">Jun 2025<br>IT & Software, T.C. Ministry of National Education.</p></li>
+        <li class="reveal"><h3 data-i18n="e4_title">IT Support / Help Desk Intern</h3><p data-i18n="e4_desc">Sep 2024 – Jun 2025 · Teknofix, Istanbul<br>Help desk and field support, hardware troubleshooting, network cabling, Windows support.</p></li>
+        <li class="reveal"><h3 data-i18n="e5_title">Information Technologies – Software</h3><p data-i18n="e5_desc">Sep 2023 – Jun 2025<br>Şehit Yüzbaşı Yusuf Kenan Vocational and Technical Anatolian High School</p></li>
+      </ol>
+    </section>
+
+    <section id="resume" class="view">
+      <div class="head reveal">
+        <p class="label" data-i18n="cv_label">Resume</p>
+        <h2 data-i18n="cv_title">Curriculum Vitae</h2>
+      </div>
+
+      <!-- ENGLISH CV -->
+      <article class="cv-sheet reveal" id="cv-en">
+        <h3 class="cv-name">Beytullah Ayar</h3>
+        <p class="cv-role">Frontend Developer & UI Engineer</p>
+        <p class="cv-meta">Remote | <a href="mailto:beytullah.devv@icloud.com">beytullah.devv@icloud.com</a> | <a href="https://github.com/Beytullahayar">github.com/Beytullahayar</a> | <a href="https://www.instagram.com/beytullah.dev">@beytullah.dev</a></p>
+
+        <h4>Summary</h4>
+        <p>Frontend and web developer building fast, luxury responsive websites, real-time web applications and custom digital solutions with HTML5, CSS3, JavaScript (ES6+), React and Node.js. Delivered live production systems for a commercial client in Den Haag, including a QR table ordering and POS platform and a trilingual reservation and order website. Also develops AI-integrated tooling with the Model Context Protocol (MCP).</p>
+
+        <h4>Technical Skills</h4>
+        <p><b>Front end:</b> HTML5, CSS3, JavaScript (ES6+), React, Vite, responsive UI, design systems, i18n</p>
+        <p><b>Back end and languages:</b> Node.js, Python, Java, Go</p>
+        <p><b>APIs and AI:</b> REST API, Fetch API, JSON, async/await, MCP (Model Context Protocol), AI workflows</p>
+        <p><b>Tools:</b> Git, GitHub, GitHub Pages, VS Code, browser developer tools</p>
+        <p><b>IT support:</b> Help desk, technical support, hardware troubleshooting, network cabling, Windows OS, field support</p>
+
+        <h4>Professional Experience</h4>
+        <div class="cv-job">
+          <p class="cv-title">Freelance Web & Systems Developer</p>
+          <p class="cv-meta">Self-employed | Remote | Sep 2026 – Present</p>
+          <ul>
+            <li>Built a real-time QR table ordering, live kitchen display and waiter management system for a 13-table patisserie in Den Haag, running in live production.</li>
+            <li>Developed a trilingual (TR / NL / EN) luxury web platform with table reservations, live opening-hour status, Euro pricing and order dispatch via WhatsApp and Outlook.</li>
+            <li>Designed and deployed the official responsive restaurant website for the same client.</li>
+            <li>Handled UI design, development and deployment remotely.</li>
+          </ul>
+        </div>
+        <div class="cv-job">
+          <p class="cv-title">IT Support / Help Desk Technician (Intern)</p>
+          <p class="cv-meta">Teknofix | Maltepe, Istanbul, Türkiye | Sep 2024 – Jun 2025</p>
+          <ul>
+            <li>Provided IT support and help desk assistance, including on-site field support.</li>
+            <li>Performed hardware installation and troubleshooting, network cabling and Windows OS support.</li>
+          </ul>
+        </div>
+
+        <h4>Projects</h4>
+        <ul>
+          <li><b>Yeşilçam Patisserie – Real-Time QR Table Ordering & POS System</b> – Live QR ordering, kitchen display with audio alerts and waiter management with daily sales reports (Den Haag).</li>
+          <li><b>Yeşilçam Patisserie – Multilingual Web Platform, Reservation & Baklava Order System</b> – TR / NL / EN luxury website with Euro pricing, reservations and WhatsApp/Outlook dispatch (Den Haag).</li>
+          <li><b>Yeşilçam Patisserie – Official Restaurant Website</b> – Responsive dark glass-style business website (Den Haag). <a href="https://yesssilcam.github.io/yesilcampatisserie-menu/">Live demo</a></li>
+          <li><b>Design Token MCP (Live Theme Engine)</b> – Node.js MCP server that lets AI assistants update design tokens in a live preview. <a href="https://github.com/Beytullahayar/design-token-mcp">Code</a></li>
+          <li><b>Aura Islam</b> – Mobile-first prayer times app with live countdown, Hijri calendar, Qibla finder and Dhikr counter. <a href="https://auraislam.github.io">Live demo</a></li>
+          <li><b>STORE.IO</b> – Luxury editorial e-commerce storefront with category filtering and a persistent cart. <a href="https://beytullahayar.github.io/-STORE.IO/">Live demo</a> | <a href="https://github.com/Beytullahayar/-STORE.IO">Code</a></li>
+          <li><b>Weather App (React & Vite)</b> – Weather dashboard with feels-like, humidity, wind and pressure metrics, a 5-day forecast and an EN/TR interface. <a href="https://beytullahayar.github.io/weather-app-react/">Live demo</a> | <a href="https://github.com/Beytullahayar/weather-app-react">Code</a></li>
+          <li><b>Currency Converter</b> – Currency conversion with live exchange rates from a REST API. <a href="https://beytullahayar.github.io/currency-converter/">Live demo</a> | <a href="https://github.com/Beytullahayar/currency-converter">Code</a></li>
+        </ul>
+
+        <h4>Education</h4>
+        <div class="cv-job">
+          <p class="cv-title">Associate Degree, Web Design and Coding</p>
+          <p class="cv-meta">Bingöl University | Sep 2026 – Jun 2028 (expected)</p>
+        </div>
+        <div class="cv-job">
+          <p class="cv-title">High School Diploma, Information Technologies – Software</p>
+          <p class="cv-meta">Şehit Yüzbaşı Yusuf Kenan Vocational and Technical Anatolian High School | Sep 2023 – Jun 2025</p>
+        </div>
+
+        <h4>Certifications</h4>
+        <ul>
+          <li>Official Business Opening & Trade Certificate (IT & Software), T.C. Ministry of National Education, Jun 2025</li>
+          <li>PCAP – Programming Essentials in Python, Cisco Networking Academy, May 2022</li>
+          <li>Anthropic Claude Course Completion, BTK Academy, Oct 2026</li>
+          <li>ChatGPT Course Completion, BTK Academy, Oct 2026</li>
+          <li>Gamma AI Course Completion, BTK Academy, Oct 2026</li>
+          <li>Artificial Intelligence Applications Course Completion, BTK Academy, Dec 2026</li>
+        </ul>
+      </article>
+
+      <!-- TURKISH CV -->
+      <article class="cv-sheet reveal" id="cv-tr" style="display: none;">
+        <h3 class="cv-name">Beytullah Ayar</h3>
+        <p class="cv-role">Frontend Geliştirici & UI Mühendisi</p>
+        <p class="cv-meta">Remote (Uzaktan) | <a href="mailto:beytullah.devv@icloud.com">beytullah.devv@icloud.com</a> | <a href="https://github.com/Beytullahayar">github.com/Beytullahayar</a> | <a href="https://www.instagram.com/beytullah.dev">@beytullah.dev</a></p>
+
+        <h4>Özet</h4>
+        <p>HTML5, CSS3, JavaScript (ES6+), React ve Node.js kullanarak hızlı, lüks ve duyarlı (responsive) web siteleri, gerçek zamanlı web uygulamaları ve özel dijital çözümler geliştiren frontend ve web geliştiricisiyim. Den Haag'da faaliyet gösteren ticari bir işletme için aktif kullanımda olan QR masa sipariş ve POS sistemi ile üç dilli rezervasyon ve sipariş web platformunu geliştirdim. Ayrıca Model Context Protocol (MCP) kullanarak yapay zeka entegreli araçlar geliştiriyorum.</p>
+
+        <h4>Teknik Beceriler</h4>
+        <p><b>Frontend:</b> HTML5, CSS3, JavaScript (ES6+), React, Vite, duyarlı arayüz tasarımı, tasarım sistemleri, çoklu dil (i18n)</p>
+        <p><b>Backend ve diller:</b> Node.js, Python, Java, Go</p>
+        <p><b>API ve Yapay Zeka:</b> REST API, Fetch API, JSON, async/await, MCP (Model Context Protocol), yapay zeka iş akışları</p>
+        <p><b>Araçlar:</b> Git, GitHub, GitHub Pages, VS Code, tarayıcı geliştirici araçları</p>
+        <p><b>BT Destek:</b> Yardım masası (Help desk), teknik destek, donanım sorun giderme, ağ kablolama, Windows işletim sistemi, saha desteği</p>
+
+        <h4>İş Deneyimi</h4>
+        <div class="cv-job">
+          <p class="cv-title">Serbest Web & Sistem Geliştirici</p>
+          <p class="cv-meta">Bağımsız | Remote (Uzaktan) | Eyl 2026 – Günümüz</p>
+          <ul>
+            <li>Den Haag'da 13 masalı bir işletme için aktif kullanımda olan gerçek zamanlı QR masa sipariş, mutfak ekranı (KDS) ve garson yönetim sistemini geliştirdim.</li>
+            <li>Masa rezervasyonu, anlık açık/kapalı durum göstergesi, Euro fiyat hesaplama ve WhatsApp/Outlook üzerinden sipariş yönlendirme özelliklerine sahip üç dilli (TR / NL / EN) lüks web platformunu geliştirdim.</li>
+            <li>Aynı işletmenin resmi ve mobil uyumlu tanıtım web sitesini tasarlayıp yayına aldım.</li>
+            <li>Arayüz tasarımı, yazılım geliştirme ve yayınlama süreçlerini uzaktan yürüttüm.</li>
+          </ul>
+        </div>
+        <div class="cv-job">
+          <p class="cv-title">BT Destek / Yardım Masası Teknisyeni (Stajyer)</p>
+          <p class="cv-meta">Teknofix | Maltepe, İstanbul, Türkiye | Eyl 2024 – Haz 2025</p>
+          <ul>
+            <li>Yerinde saha desteği de dahil olmak üzere BT ve yardım masası teknik desteği sağladım.</li>
+            <li>Donanım kurulumu, arıza tespiti, ağ kablolama ve Windows işletim sistemi desteği gerçekleştirdim.</li>
+          </ul>
+        </div>
+
+        <h4>Projeler</h4>
+        <ul>
+          <li><b>Yeşilçam Patisserie – Gerçek Zamanlı QR Masa Sipariş & POS Sistemi</b> – Sesli uyarı destekli mutfak ekranı, canlı QR sipariş ve günlük satış raporlu garson yönetim sistemi (Den Haag).</li>
+          <li><b>Yeşilçam Patisserie – Çok Dilli Web Platformu, Rezervasyon & Baklava Sipariş Sistemi</b> – Euro fiyatlandırma, masa rezervasyonu ve WhatsApp/Outlook yönlendirmeli TR / NL / EN lüks web sitesi (Den Haag).</li>
+          <li><b>Yeşilçam Patisserie – Resmi Restoran Web Sitesi</b> – Koyu cam (glass) tasarımlı duyarlı kurumsal web sitesi (Den Haag). <a href="https://yesssilcam.github.io/yesilcampatisserie-menu/">Canlı demo</a></li>
+          <li><b>Design Token MCP (Canlı Tema Motoru)</b> – Yapay zeka asistanlarının canlı önizlemede tasarım tokenlarını güncellemesini sağlayan Node.js MCP sunucusu. <a href="https://github.com/Beytullahayar/design-token-mcp">Kod</a></li>
+          <li><b>Aura Islam</b> – Canlı namaz vakti geri sayımı, Hicri takvim, kıble bulucu ve zikirmatik içeren mobil öncelikli uygulama. <a href="https://auraislam.github.io">Canlı demo</a></li>
+          <li><b>STORE.IO</b> – Kategori filtreleme ve kalıcı sepet özellikli minimalist lüks e-ticaret vitrini. <a href="https://beytullahayar.github.io/-STORE.IO/">Canlı demo</a> | <a href="https://github.com/Beytullahayar/-STORE.IO">Kod</a></li>
+          <li><b>Hava Durumu Uygulaması (React & Vite)</b> – Hissedilen sıcaklık, nem, rüzgar ve basınç verileri, 5 günlük tahmin ve EN/TR arayüz sunan hava durumu paneli. <a href="https://beytullahayar.github.io/weather-app-react/">Canlı demo</a> | <a href="https://github.com/Beytullahayar/weather-app-react">Kod</a></li>
+          <li><b>Döviz Çevirici</b> – REST API üzerinden anlık kurlarla çalışan döviz hesaplama aracı. <a href="https://beytullahayar.github.io/currency-converter/">Canlı demo</a> | <a href="https://github.com/Beytullahayar/currency-converter">Kod</a></li>
+        </ul>
+
+        <h4>Eğitim</h4>
+        <div class="cv-job">
+          <p class="cv-title">Ön Lisans, Web Tasarımı ve Kodlama</p>
+          <p class="cv-meta">Bingöl Üniversitesi | Eyl 2026 – Haz 2028 (beklenen)</p>
+        </div>
+        <div class="cv-job">
+          <p class="cv-title">Lise Diploması, Bilişim Teknolojileri – Yazılım</p>
+          <p class="cv-meta">Şehit Yüzbaşı Yusuf Kenan Mesleki ve Teknik Anadolu Lisesi | Eyl 2023 – Haz 2025</p>
+        </div>
+
+        <h4>Sertifikalar</h4>
+        <ul>
+          <li>İş Yeri Açma ve Ustalık Belgesi (Bilişim Teknolojileri – Yazılım), T.C. Millî Eğitim Bakanlığı, Haz 2025</li>
+          <li>PCAP – Python Programlama Temelleri, Cisco Networking Academy, May 2022</li>
+          <li>Anthropic Claude Eğitimi Tamamlama Sertifikası, BTK Akademi, Eki 2026</li>
+          <li>ChatGPT Eğitimi Tamamlama Sertifikası, BTK Akademi, Eki 2026</li>
+          <li>Gamma AI Eğitimi Tamamlama Sertifikası, BTK Akademi, Eki 2026</li>
+          <li>Yapay Zeka Uygulamaları Eğitimi Tamamlama Sertifikası, BTK Akademi, Ara 2026</li>
+        </ul>
+      </article>
+
+      <p class="center reveal"><a class="btn solid cv-download" href="Beytullah Ayar - Curriculum Vitae.pdf" download data-i18n="btn_cv_pdf">Download CV (PDF)</a></p>
+    </section>
+
+    <section id="contact" class="view">
+      <div class="head reveal">
+        <p class="label" data-i18n="contact_label">Contact</p>
+        <h2 data-i18n="contact_title">Let's talk</h2>
+        <p data-i18n="contact_desc">Have a project in mind? Tell me what you need and let's build it.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <form id="mail-form" class="card">
+          <h3 data-i18n="form_title">Send a message</h3>
+          <label><span data-i18n="form_name">Your name</span><input id="f-name" required></label>
+          <label><span data-i18n="form_msg">Message</span><textarea id="f-msg" rows="5" required></textarea></label>
+          <div class="send-split">
+            <button class="btn solid" type="button" id="send-icloud" data-i18n="btn_mail">Send via Mail</button>
+            <button class="btn" type="button" id="send-gmail" data-i18n="btn_gmail">Send via Gmail</button>
+          </div>
+        </form>
+        <div class="card connect">
+          <h3 data-i18n="connect_title">Connect</h3>
+          <a href="mailto:beytullah.devv@icloud.com">Email (iCloud)<span>beytullah.devv@icloud.com</span></a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=beytullahayr12@gmail.com" target="_blank" rel="noopener">Gmail<span>beytullahayr12@gmail.com</span></a>
+          <a href="https://www.instagram.com/beytullah.dev" target="_blank" rel="noopener">Instagram<span data-i18n="insta_sub">@beytullah.dev · Developer & digital studio</span></a>
+          <a href="https://github.com/Beytullahayar" target="_blank" rel="noopener">GitHub<span>github.com/Beytullahayar</span></a>
+          <a href="https://www.linkedin.com/in/beytullah-ayar-28b2a6262" target="_blank" rel="noopener">LinkedIn<span>Beytullah Ayar</span></a>
+          <a class="cv-download" href="Beytullah Ayar - Curriculum Vitae.pdf" download>CV<span data-i18n="cv_sub">Download PDF</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Beytullah Ayar</footer>
+
+  <div class="lightbox" id="lightbox"><button class="lb-close" id="lb-close" aria-label="Close">✕</button><img alt="Certificate enlarged"></div>
+  <script src="script.js"></script>
+</body>
+</html>
