@@ -145,25 +145,35 @@ footer { padding-bottom: 2.5rem; color: var(--muted); font-size: 0.88rem; text-a
 .js .reveal.visible { opacity: 1; transform: none; }
 
 @media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; min-height: auto; padding-top: 6.5rem; }
-  .badge-wrap { margin-top: 1.5rem; }
-  .chip { display: none; }
-  .panel, .contact-grid { grid-template-columns: 1fr; }
-  .tl::before { left: 6px; }
-  .tl li, .tl li:nth-child(even) { width: 100%; margin-left: 0; padding: 0 0 2rem 2rem; text-align: left; }
-  .tl li::after, .tl li:nth-child(even)::after { left: 1px; right: auto; }
-  .cv-sheet { padding: 1.6rem 1.3rem; }
+  .nav {
+    width: calc(100% - 16px);
+    padding: 0.45rem 0.5rem;
+    gap: 0.35rem;
+  }
+  .logo { display: none; }
+  .nav nav {
+    gap: 0.35rem;
+    font-size: 0.68rem;
+  }
+  .nav nav a {
+    display: inline !important;
+    white-space: nowrap;
+  }
+  .nav-controls {
+    gap: 0.25rem;
+    flex-shrink: 0;
+  }
+  .lang-btn {
+    height: 26px;
+    padding: 0 0.45rem;
+    font-size: 0.65rem;
+  }
+  .theme {
+    width: 26px;
+    height: 26px;
+    font-size: 0.8rem;
+  }
 }
-@media (max-width: 480px) {
-  .send-split { grid-template-columns: 1fr; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .caret { animation: none; }
-  .splash i::after { animation: none; transform: none; }
-  .js .reveal { opacity: 1; transform: none; transition: none; }
-}
-
 /* ---------- Tech Stack ---------- */
 .tiles {
   grid-column: 1 / -1;
